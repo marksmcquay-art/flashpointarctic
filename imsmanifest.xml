@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="_5WbZySZG3zT" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+      <general>
+        <title>
+          <langstring xml:lang="x-none">Flashpoint Arctic</langstring>
+        </title>
+      </general>
+      <lifecycle>
+        <version>
+          <langstring xml:lang="x-none">1</langstring>
+        </version>
+        <status>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">Final</langstring>
+          </value>
+        </status>
+      </lifecycle>
+      <metametadata>
+        <metadatascheme>ADL SCORM 1.2</metadatascheme>
+      </metametadata>
+      <educational>
+        <typicallearningtime>
+          <datetime>PT0H0M0S</datetime>
+        </typicallearningtime>
+      </educational>
+      <rights>
+        <cost>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </cost>
+        <copyrightandotherrestrictions>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </copyrightandotherrestrictions>
+      </rights>
+    </lom>
+  </metadata>
+  <organizations default="Flashpoint_Arctic_ORG">
+    <organization identifier="Flashpoint_Arctic_ORG">
+      <title>Flashpoint Arctic</title>
+      <item identifier="Wargame_SCO" isvisible="true" identifierref="__5WbZySZG3zT_RES">
+        <title>Flashpoint Arctic</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__5WbZySZG3zT_RES" type="webcontent" href="index_lms.html" adlcp:scormtype="sco">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="mobile/5zF9O41YxjP_P_0_345_2048_1386.png" />
+      <file href="mobile/60eCQYZPkFB.png" />
+      <file href="mobile/6ePq1dNpg2H.png" />
+      <file href="mobile/6A4Fr0HoV6I.png" />
+      <file href="mobile/6j7GV0P81b9.png" />
+      <file href="mobile/6KmG8lAIfpu.png" />
+      <file href="mobile/639eeO7TpvX.png" />
+      <file href="mobile/60Tnm77rdLf.png" />
+      <file href="mobile/6bJhprHe5Df.png" />
+      <file href="mobile/6WFyFENn33K.png" />
+      <file href="mobile/5WYsT657mYm.png" />
+      <file href="mobile/5XEVgGCMIMT.png" />
+      <file href="mobile/6YaXYrjnlUc.png" />
+      <file href="mobile/5XHNHAiGtol.png" />
+      <file href="mobile/6eOL3sBVwfL.png" />
+      <file href="mobile/6hY9njwY07w.png" />
+      <file href="mobile/6fZTnaFTs76.png" />
+      <file href="mobile/6i3smZLKWeq.png" />
+      <file href="mobile/6obCnW4LesY.png" />
+      <file href="mobile/5iMFDgH2T3r.png" />
+      <file href="mobile/67agtomDxb8.png" />
+      <file href="mobile/6c3BQcQNPNI.png" />
+      <file href="mobile/5fo5wbcQsKX.png" />
+      <file href="mobile/62lZnjsRSjo.png" />
+      <file href="mobile/6SOGG3MQGN1.png" />
+      <file href="mobile/6QRBcOk6nAO.png" />
+      <file href="mobile/66UbpmgYDsV.png" />
+      <file href="mobile/5scRhPADqdX.png" />
+      <file href="mobile/5iLbAwESRpy.png" />
+      <file href="mobile/6mhj3SUbvch.png" />
+      <file href="mobile/6EXudahkM3h.png" />
+      <file href="mobile/6pqAU1C7Lz3.png" />
+      <file href="mobile/5XdkP4EoHhc.png" />
+      <file href="mobile/5zCDuiMvDSJ.png" />
+      <file href="mobile/6rYXOMmxJuS.png" />
+      <file href="mobile/5W4X2bNnKtd.png" />
+      <file href="mobile/6HFBEktMecs.png" />
+      <file href="mobile/6e1ES08peN7.jpg" />
+      <file href="mobile/6R0CBTo6Q6L.png" />
+      <file href="mobile/5qHQIUQ8wXJ.png" />
+      <file href="mobile/5u6RayHvVXO.png" />
+      <file href="mobile/5UjzxShylmL.png" />
+      <file href="mobile/6Ue8Vd2x0Fa.png" />
+      <file href="mobile/6E8FNlCWQRz.png" />
+      <file href="mobile/5qlBhjMEhCK.png" />
+      <file href="mobile/6QUmqMMMUHT.png" />
+      <file href="mobile/658ztngf4xu.png" />
+      <file href="meta.xml" />
+      <file href="story_content/user.js" />
+      <file href="mobile/Shape5lsJATlDuLo.png" />
+      <file href="mobile/Shape6RsTBO8HXgn.png" />
+      <file href="mobile/Shape6mt0KhruLMq.png" />
+      <file href="mobile/Shape5wtchr9hp1W.png" />
+      <file href="mobile/Shape5cgSA5t1Up7.png" />
+      <file href="mobile/Shape6XdJaoGFrMh.png" />
+      <file href="mobile/Shape5le4siJihjB.png" />
+      <file href="mobile/Shape5csMPWu36IB.png" />
+      <file href="mobile/txt__default_6cX9m03XvWl.png" />
+      <file href="mobile/txt__default_6Egg91usVV3.png" />
+      <file href="mobile/txt__default_6DsVxEoy8nN.png" />
+      <file href="mobile/txt__default_6QeLwEbS74W.png" />
+      <file href="mobile/txt__default_6jCy1Ir4JJq.png" />
+      <file href="mobile/txt__default_5VGwezbhQjU.png" />
+      <file href="mobile/txt__default_5tcLnZhheXy.png" />
+      <file href="mobile/txt__default_6my1jV0hSbD.png" />
+      <file href="mobile/txt__default_63QzSlJuBNQ.png" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5clFHkJhseA.js" />
+      <file href="html5/data/js/632v69mqFz0.js" />
+      <file href="html5/data/js/6MlpesyssKN.js" />
+      <file href="html5/data/js/6PnfugpaCEL.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
